@@ -1,0 +1,17 @@
+<metadata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CustomObject">
+    <fullName>First_PR__c</fullName>
+    <label>First PR</label>
+    <pluralLabel>First PRs</pluralLabel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableActivities>false</enableActivities>
+    <enableReports>true</enableReports>
+    <enableHistory>false</enableHistory>
+    <nameField>
+        
+        <label>First PR Name</label>
+        <type>Text</type>
+    </nameField>
+    <sharingModel>ReadWrite</sharingModel>
+    <visibility>Public</visibility>
+    
+</metadata>
