@@ -1,0 +1,25 @@
+<metadata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PermissionSet">
+    <fullName>First_PR_PS</fullName>
+    <label>First PR PS</label>
+    <description>First_PR_PS</description>
+
+    
+    
+    <objectPermissions>
+        <allowCreate>false</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>false</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>First_PR__c</object>
+        <viewAllRecords>false</viewAllRecords>
+    </objectPermissions>
+    
+    
+
+    
+
+    
+
+
+</metadata>
